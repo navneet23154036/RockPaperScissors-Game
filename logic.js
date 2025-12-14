@@ -89,6 +89,7 @@ let compScore = 0;
     restartBtn.addEventListener("click", () => {
     userScore = 0;
     compScore = 0;
+    // comment
 
     userScorePara.innerText = 0;
     compScorePara.innerText = 0;
