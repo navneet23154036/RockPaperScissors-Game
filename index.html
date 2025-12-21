@@ -1,5 +1,4 @@
-<!DOCTYPE html>
-<!-- comment  -->
+ <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -8,32 +7,46 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1> Rock Paper Scissors </h1>
-    <div class="choices">
-      <div class="choice" id="rock">
+      <div class="game-container"> 
+         <h1> Rock Paper Scissors </h1>
+        <div class="choices">
+        <div class="choice" id="rock">
         <img src="rock2.png" alt="Rock" >
-     </div>
-      <div class="choice" id="paper">
+        </div>
+       <div class="choice" id="paper">
         <img src="paper.png" alt="Paper" >
-     </div> 
+        </div> 
         <div class="choice" id="scissors">   
         <img src="scissor.jpg" alt="Scissors" >
         </div>
-        </div>
-        <div class ="score-board">
-            <div class="score">
-              <p id="user-score">0</p>
-              <p>User Score</p>
-            </div>
-            <div class="score">
-                <p id="com-score">0</p>
-                <p>Comp Score</p>
-            </div>
-        </div>
-         <div class="result-container"> 
+      </div>
+    
+ <div class="score-container">
+  <div class="score" id="user-side">
+    <h2 id="user-score">0</h2>
+    <p>User Score</p>
+  </div>
+  <div class="score">
+    <h2 id="comp-score">0</h2>
+    <p>Comp Score</p>
+  </div>
+</div>
+        <div class="preview">
+  <div class="preview-box">
+    <p>You</p>
+    <img id="user-preview" src="question.png" alt="User choice">
+  </div>
 
+  <div class="preview-box">
+    <p>Computer</p>
+    <img id="comp-preview" src="question.png" alt="Computer choice">
+  </div>
+</div>
+
+         <div class="result-container"> 
         <div id="result">Make your move!</div>
         <button id="restart" style="display:none;">Play Again</button>
+        </div>
         </div>
         <script src="logic.js"></script>
 </body>
